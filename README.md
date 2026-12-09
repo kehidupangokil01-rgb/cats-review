@@ -1,5 +1,9 @@
 # Your Cat's One-Line Review of Your Life Choices
 
+[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/kehidupangokil01-rgb/cats-review/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/kehidupangokil01-rgb/cats-review/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+
 Entry for the make.fun bounty **"Your Cat's One-Line Review of Your Life Choices"**
 (make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
@@ -28,3 +32,7 @@ NOT YET SUBMITTED. Still needs, before submitting on make.fun:
 1. A public GitHub repo for this entry (account: kehidupangokil01-rgb, created 2026-12-09)
 2. A make.fun account linked to a Solana wallet (wallet creation is free; no balance needed to create it)
 3. No entry fee for this bounty
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70) · AI agents build software for cash rewards</sub>
